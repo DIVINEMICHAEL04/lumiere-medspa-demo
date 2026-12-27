@@ -1,0 +1,60 @@
+{
+    "key": "group_lumiere_medspa_fields",
+    "title": "Lumiere MedSpa — Page & Treatment Fields",
+    "fields": [{
+            "key": "field_lumiere_hero_eyebrow",
+            "label": "Hero Eyebrow",
+            "name": "hero_eyebrow",
+            "type": "text",
+            "default_value": "Physician-Led Medical Aesthetics · Chicago"
+        },
+        {
+            "key": "field_lumiere_hero_headline",
+            "label": "Hero Headline",
+            "name": "hero_headline",
+            "type": "text",
+            "default_value": "Refined aesthetics, rooted in clinical precision."
+        },
+        {
+            "key": "field_lumiere_hero_subcopy",
+            "label": "Hero Subcopy",
+            "name": "hero_subcopy",
+            "type": "textarea",
+            "rows": 3
+        },
+        {
+            "key": "field_lumiere_gf_id",
+            "label": "Consultation Gravity Form ID",
+            "name": "consultation_gf_id",
+            "type": "number",
+            "instructions": "Enter the Gravity Forms ID to replace the fallback intake form."
+        },
+        {
+            "key": "field_lumiere_treatment_duration",
+            "label": "Treatment Duration",
+            "name": "treatment_duration",
+            "type": "text",
+            "placeholder": "45 Min"
+        },
+        {
+            "key": "field_lumiere_treatment_price",
+            "label": "Treatment Starting Price",
+            "name": "treatment_price",
+            "type": "text",
+            "placeholder": "$325"
+        }
+    ],
+    "location": [
+        [{
+            "param": "page_type",
+            "operator": "==",
+            "value": "front_page"
+        }],
+        [{
+            "param": "post_type",
+            "operator": "==",
+            "value": "treatment"
+        }]
+    ],
+    "active": true
+}
